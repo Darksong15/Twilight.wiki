@@ -1,0 +1,1 @@
+Welcome to the Twilight wiki! and if you are a beginner to my little pony then you are in luck, because we got the definitions of my little pony characters and there elements and there personally. 
